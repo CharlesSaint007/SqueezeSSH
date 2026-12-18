@@ -15,7 +15,11 @@ fun signingValue(name: String): String? =
 
 android {
     namespace = "me.nick.squeezessh"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "me.nick.squeezessh"
