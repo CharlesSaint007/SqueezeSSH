@@ -1,7 +1,7 @@
 # SqueezeSSH — notes for Claude
 
 An Android SSH client (JuiceSSH replacement), Kotlin + Jetpack Compose. Public repo
-`github.com/CharlesSaint007/SqueezeSSH`. The README is the user-facing doc; this file is what you need to work on it.
+`github.com/NickOfTime49/SqueezeSSH`. The README is the user-facing doc; this file is what you need to work on it.
 
 ## Non-negotiables
 - **Git identity is repo-local:** `Nick` / `20345247+CharlesSaint007@users.noreply.github.com`. Never a global or
