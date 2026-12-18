@@ -121,7 +121,7 @@ Sessions survive the app being backgrounded or swiped from Recents. Some phones 
 
 Every build is published to [GitHub Releases](../../releases).
 
-**Stable:** in Obtainium, add `https://github.com/CharlesSaint007/SqueezeSSH` and leave the defaults
+**Stable:** in Obtainium, add `https://github.com/NickOfTime49/SqueezeSSH` and leave the defaults
 (*Include prereleases* off). Stable releases contain only the stable APK and dev builds are always pre-releases,
 so no APK filter is needed.
 
